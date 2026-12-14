@@ -862,5 +862,9 @@
       ],
       "conclusion": "L'évaluation empirique de l'INCELLDERM Sheer Glow BB au Canada révèle un produit avec une forte performance esthétique mais une confiance scientifique faible. Bien que l'effet d'éclat naturel et les capacités d'hydratation soient bien accueillis (T2B >60%), le NPS négatif (-33.5) découle de l'incertitude des consommateurs concernant l'efficacité des peptides brevetés et des extraits végétaux. Le principal moteur de conversion de l'échantillon à l'achat pleine taille est économique, spécifiquement la remise par lot CAD (96.5% de préférence). Pour rectifier le déficit de confiance et améliorer le ROI régional, RIMAN doit mettre en œuvre une stratégie double : renforcer le contenu éducatif autour de Giant BYoungPool Leaf Water et des complexes de peptides pour aborder l'incertitude d'efficacité de 99.5%, et restructurer les modèles de tarification pour souligner la valeur via le regroupement. Adresser les points de douleur logistiques tels que les droits de douane stabilisera davantage le parcours client, transformant les détracteurs passifs en promoteurs actifs sur le marché canadien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
